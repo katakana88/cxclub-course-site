@@ -12601,7 +12601,7 @@ https://exincarnation.org/傳統修行五步圖解/
 https://zh.wikisource.org/wiki/性命圭旨/ 
 
 (2)《慧命经》灵肉脱离修行图解
-(3)https://zh.wikisource.org/wiki/慧命經/
+https://zh.wikisource.org/wiki/慧命經/
 
 这个是《性命圭旨》的原文。
 今天先讲这个里面的灵肉脱离五步法。
